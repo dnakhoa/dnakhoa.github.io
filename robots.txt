@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dnakhoa.github.io/everything-data-structures/sitemap.xml
+Sitemap: https://dnakhoa.github.io/everything-data-structures/sitemap.txt
